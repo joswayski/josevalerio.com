@@ -76,6 +76,8 @@ describe("home page", () => {
     fireEvent.click(screen.getByRole("tab", { name: /^All/ }));
     expect(screen.queryByRole("searchbox", { name: "Filter servers" })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Change filters" }));
+    expect(screen.queryByRole("combobox")).not.toBeInTheDocument();
+    expect(screen.queryByRole("checkbox")).not.toBeInTheDocument();
     const filter = screen.getByRole("searchbox", { name: "Filter servers" });
     fireEvent.change(filter, { target: { value: "Rust" } });
 

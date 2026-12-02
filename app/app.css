@@ -854,8 +854,8 @@ button {
   font-size: 0.8rem;
 }
 
-.vgui-input,
-.vgui-select {
+.vgui-input {
+  width: 14rem;
   height: 1.7rem;
   padding: 0 0.45rem;
   background: var(--vgui-list);
@@ -869,31 +869,8 @@ button {
   font-size: 0.8rem;
 }
 
-.vgui-input {
-  width: 14rem;
-}
-
 .vgui-input::placeholder {
   color: #939d8c;
-}
-
-.vgui-select {
-  min-width: 6.5rem;
-  cursor: pointer;
-}
-
-.vgui-filter-checkbox {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--ink-soft);
-  font-size: 0.8rem;
-  cursor: pointer;
-  user-select: none;
-}
-
-.vgui-filter-checkbox input {
-  accent-color: var(--accent);
 }
 
 .vgui-filter-clear {
