@@ -4,7 +4,7 @@ Projects and occasional writing.
 
 ## Development
 
-Use Node 24 (the CI version), or another version supported by `package.json`.
+Use Node 26 (the CI version), or another version supported by `package.json`.
 The site uses Vite 8 (Rolldown/Oxc), Vitest 5, TypeScript 7's native compiler,
 and the Rust-based Oxlint/Oxfmt tools. Node/npm remain the development tools;
 deployment remains static.
