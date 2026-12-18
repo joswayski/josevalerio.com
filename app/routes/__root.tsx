@@ -3,6 +3,7 @@
 import { useEffect, type ReactNode } from "react";
 import {
   createRootRoute,
+  type ErrorComponentProps,
   HeadContent,
   Outlet,
   Scripts,
@@ -81,10 +82,11 @@ function RootHtml({ children, includeScripts }: { children: ReactNode; includeSc
   );
 }
 
-function ErrorPage({ error }: { error: Error }) {
+function ErrorPage({ error: thrown }: ErrorComponentProps) {
   useEffect(() => {
-    console.error("Unhandled route error", error);
-  }, [error]);
+    console.error("Unhandled route error", thrown);
+  }, [thrown]);
+  const error = thrown instanceof Error ? thrown : new Error(String(thrown));
 
   return (
     <ErrorScreen

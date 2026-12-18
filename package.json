@@ -21,8 +21,8 @@
     "node": ">=26.15.1"
   },
   "dependencies": {
-    "@tanstack/react-router": "1.170.28",
-    "@tanstack/react-start": "1.168.45",
+    "@tanstack/react-router": "1.170.41",
+    "@tanstack/react-start": "1.168.60",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
   },
@@ -43,8 +43,8 @@
     "oxlint": "1.87.0",
     "tailwindcss": "^4.1.4",
     "typescript": "7.0.2",
-    "vite": "8.3.3",
+    "vite": "8.3.7",
     "vitest": "5.0.3",
-    "wrangler": "4.149.0"
+    "wrangler": "4.153.0"
   }
 }
