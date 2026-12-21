@@ -125,6 +125,8 @@ function Home() {
   const shownCount =
     (showProjects ? visibleProjects.length : 0) + (showWriting ? visiblePosts.length : 0);
 
+  const statusText = hasActiveFilters ? `${shownCount} matching` : "";
+
   return (
     <main className="page-shell">
       <div className="site-panel">
@@ -135,13 +137,7 @@ function Home() {
               <SiteLinks />
             </header>
           }
-          statusText={
-            hasActiveFilters ? (
-              <span role="status">{shownCount} matching</span>
-            ) : (
-              "Valerio Group LLC"
-            )
-          }
+          statusText={statusText ? <span role="status">{statusText}</span> : null}
         >
           <p className="home-bio">
             I fix shipping labels at{" "}
